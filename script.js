@@ -60,6 +60,7 @@ const projects = [
     tags: ["Reconhecimento Facial", "JavaScript", "Node.js"],
     featured: true,
     url: "https://github.com/victords97/VotaFucapi",
+    image: "assets/votafucapi.png",
   },
   {
     title: "Integração com MongoDB",
