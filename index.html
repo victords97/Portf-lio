@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio profissional de Victor Pontes Dos Santos, desenvolvedor de sistemas web."
+    />
+    <title>Victor Pontes Dos Santos | Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header" data-header>
+        <a class="brand" href="#inicio">Portfólio</a>
+
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" data-nav>
+          <a href="#sobre">Sobre</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#contatos">Contatos</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="inicio">
+          <div class="hero__copy reveal">
+            <p class="label">Desenvolvedor de Sistemas Web</p>
+            <h1>Bem-vindo ao meu Portfólio :)</h1>
+            <p>
+              Eu sou Victor Pontes Dos Santos. Crio soluções web com JavaScript, Node.js,
+              bancos de dados e APIs REST, buscando interfaces bem organizadas e sistemas fáceis
+              de evoluir.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--solid" href="#projetos">Ver projetos</a>
+              <a class="button button--outline" href="#contatos">Entrar em contato</a>
+            </div>
+
+            <div class="social-row" aria-label="Links sociais">
+              <a href="https://github.com/victords97" target="_blank" rel="noreferrer">GitHub</a>
+              <a
+                href="https://www.linkedin.com/in/victor-pontes-7271631a0"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__profile reveal">
+            <div class="profile-frame" data-tilt>
+              <img src="assets/perfil.jpg" alt="Foto de Victor Pontes Dos Santos" />
+            </div>
+            <div class="floating-card floating-card--top">
+              <span>Stack</span>
+              <strong>Full Web</strong>
+            </div>
+            <div class="floating-card floating-card--bottom">
+              <span>Foco</span>
+              <strong>API REST</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="section about" id="sobre">
+          <div class="section-heading reveal">
+            <span>Sobre mim</span>
+            <h2>Perfil profissional</h2>
+          </div>
+
+          <div class="about__grid">
+            <article class="about__text reveal">
+              <p>
+                Desenvolvedor com formação em Análise e Desenvolvimento de Sistemas e
+                pós-graduação em Desenvolvimento de Sistemas para Ambiente Web.
+              </p>
+              <p>
+                Trabalho com a construção de aplicações web conectando frontend, backend e banco
+                de dados. Minha base técnica inclui JavaScript, HTML, CSS, Node.js, SQL, SQLite3,
+                MongoDB e desenvolvimento de APIs REST.
+              </p>
+            </article>
+
+            <div class="stats reveal" aria-label="Resumo do perfil">
+              <article>
+                <strong data-count="11">0</strong>
+                <span>Tecnologias</span>
+              </article>
+              <article>
+                <strong data-count="2">0</strong>
+                <span>Formações</span>
+              </article>
+              <article>
+                <strong>Web</strong>
+                <span>Ambiente</span>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="habilidades">
+          <div class="section-heading reveal">
+            <span>Habilidades</span>
+            <h2>Tecnologias que uso</h2>
+          </div>
+
+          <div class="filter-bar reveal" data-filter-bar></div>
+          <div class="skills-grid" data-tech-grid></div>
+        </section>
+
+        <section class="section education" id="formacao">
+          <div class="section-heading reveal">
+            <span>Formação</span>
+            <h2>Base acadêmica</h2>
+          </div>
+          <div class="education-list" data-timeline></div>
+        </section>
+
+        <section class="section projects" id="projetos">
+          <div class="section-heading reveal">
+            <span>Projetos</span>
+            <h2>Destaques</h2>
+          </div>
+
+          <div class="project-tabs reveal" data-project-tabs>
+            <button class="project-tab is-active" type="button" data-project-filter="Destaques">
+              Destaques
+            </button>
+            <button class="project-tab" type="button" data-project-filter="Todos">
+              Todos os projetos
+            </button>
+          </div>
+
+          <div class="projects-grid" data-project-grid></div>
+        </section>
+
+        <section class="section contact" id="contatos">
+          <div class="section-heading reveal">
+            <span>Contatos</span>
+            <h2>Vamos conversar?</h2>
+          </div>
+
+          <div class="contact-grid reveal">
+            <a href="mailto:victorpontes.dev@email.com">
+              <span>E-mail</span>
+              <strong>victorpontes.dev@email.com</strong>
+            </a>
+            <a href="https://www.linkedin.com/in/victor-pontes-7271631a0" target="_blank" rel="noreferrer">
+              <span>LinkedIn</span>
+              <strong>victor-pontes-7271631a0</strong>
+            </a>
+            <a href="https://github.com/victords97" target="_blank" rel="noreferrer">
+              <span>GitHub</span>
+              <strong>@victords97</strong>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>Victor Pontes Dos Santos</span>
+        <a href="#inicio">Voltar ao topo</a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
