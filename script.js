@@ -2,6 +2,7 @@ const technologies = [
   { name: "JavaScript", type: "Frontend", icon: "JS", text: "Interatividade, DOM, regras de tela e consumo de APIs." },
   { name: "React", type: "Frontend", icon: "RC", text: "Componentização, estados e construção de interfaces modernas." },
   { name: "TypeScript", type: "Frontend", icon: "TS", text: "Tipagem estática para deixar aplicações JavaScript mais seguras e escaláveis." },
+  { name: "Tailwind CSS", type: "Frontend", icon: "TW", text: "Criação de interfaces responsivas com classes utilitárias e design consistente." },
   { name: "HTML", type: "Frontend", icon: "HT", text: "Estrutura semântica, acessibilidade e organização de páginas." },
   { name: "CSS", type: "Frontend", icon: "CS", text: "Layouts responsivos, animações e identidade visual consistente." },
   { name: "Node.js", type: "Backend", icon: "ND", text: "Rotas, servidores, regras de negócio e integrações." },
@@ -19,16 +20,23 @@ const education = [
     text: "Formação voltada para lógica, desenvolvimento, banco de dados e construção de sistemas.",
   },
   {
+    title: "Graduação em andamento",
+    course: "Engenharia de Software",
+    text: "Curso atual com foco em arquitetura, qualidade, processos e construção de software escalável.",
+  },
+  {
     title: "Pós-graduação",
-    course: "Desenvolvimento de Sistemas para Ambiente Web",
-    text: "Especialização focada em aplicações web, arquitetura, backend e tecnologias para internet.",
+    course: "Engenharia de Software de IA",
+    text: "Especialização voltada à aplicação de inteligência artificial no desenvolvimento e evolução de sistemas.",
   },
 ];
 
 const projects = [
   {
     title: "Mesa Flow",
-    text: "Aplicação web publicada na Vercel com foco em experiência dinâmica e fluxo de uso organizado.",
+    text: "Sistema web para organizar pedidos, mesas e fluxo de atendimento em uma interface simples e responsiva.",
+    result: "Ajuda o usuário a visualizar etapas do atendimento com mais clareza e reduzir confusão no fluxo operacional.",
+    highlights: ["Fluxo visual organizado", "Interface responsiva", "Publicação na Vercel"],
     tags: ["JavaScript", "HTML", "CSS"],
     featured: true,
     url: "https://mesa-flow-eight.vercel.app/",
@@ -36,7 +44,9 @@ const projects = [
   },
   {
     title: "AC Engenharia",
-    text: "Projeto web institucional para apresentação profissional da empresa e seus serviços.",
+    text: "Site institucional para apresentar serviços, posicionamento profissional e canais de contato da empresa.",
+    result: "Fortalece a presença digital da marca com uma experiência objetiva, responsiva e fácil de navegar.",
+    highlights: ["Layout institucional", "Seções comerciais", "Experiência mobile"],
     tags: ["Frontend", "Responsivo", "Web"],
     featured: true,
     url: "https://ac-front-end.vercel.app/",
@@ -44,19 +54,25 @@ const projects = [
   },
   {
     title: "API REST com Node.js",
-    text: "Backend com rotas organizadas, controllers, validações e persistência de dados.",
+    text: "Backend para estruturar rotas, controllers, validações e persistência de dados em aplicações web.",
+    result: "Cria uma base clara para conectar interfaces front-end a regras de negócio e bancos de dados.",
+    highlights: ["Rotas REST", "Controllers organizados", "Persistência SQL"],
     tags: ["Node.js", "API REST", "SQL"],
     featured: false,
   },
   {
     title: "Dashboard Web Responsivo",
-    text: "Interface dinâmica para visualização de dados, filtros e componentes reutilizáveis.",
+    text: "Interface dinâmica para visualização de dados, filtros e componentes reutilizáveis em diferentes telas.",
+    result: "Facilita a leitura de indicadores e mantém a navegação consistente em desktop e mobile.",
+    highlights: ["Cards de métricas", "Filtros de dados", "Layout adaptável"],
     tags: ["JavaScript", "HTML", "CSS"],
     featured: false,
   },
   {
     title: "VotaFucapi",
-    text: "Sistema de votação com reconhecimento facial, criado para validar a identidade do usuário e organizar uma experiência de voto digital mais segura.",
+    text: "Sistema de votação com reconhecimento facial para validar a identidade do usuário no processo de voto digital.",
+    result: "Aumenta a confiabilidade da votação ao combinar validação de identidade e uma jornada digital guiada.",
+    highlights: ["Reconhecimento facial", "Fluxo de votação", "Validação de usuário"],
     tags: ["Reconhecimento Facial", "JavaScript", "Node.js"],
     featured: true,
     url: "https://github.com/victords97/VotaFucapi",
@@ -64,19 +80,25 @@ const projects = [
   },
   {
     title: "Integração com MongoDB",
-    text: "Modelo de persistência em documentos para aplicações web modernas.",
+    text: "Modelo de persistência em documentos para salvar e consultar dados de aplicações web modernas.",
+    result: "Permite trabalhar com dados flexíveis e preparar integrações para APIs Node.js.",
+    highlights: ["Modelagem NoSQL", "Consultas por documento", "Integração backend"],
     tags: ["MongoDB", "Node.js"],
     featured: false,
   },
   {
     title: "Landing Page Profissional",
-    text: "Página responsiva com foco em apresentação, performance e boa leitura.",
+    text: "Página responsiva para apresentar oferta, conteúdo e chamada para ação com boa hierarquia visual.",
+    result: "Entrega uma primeira impressão mais profissional, com leitura rápida e navegação direta.",
+    highlights: ["Boa hierarquia", "Responsividade", "Performance visual"],
     tags: ["HTML", "CSS", "JavaScript"],
     featured: false,
   },
   {
     title: "Consumo de API",
-    text: "Experiência frontend conectada a endpoints REST com estados dinâmicos.",
+    text: "Experiência front-end conectada a endpoints REST com estados dinâmicos de carregamento e resposta.",
+    result: "Transforma dados externos em uma interface utilizável, organizada e preparada para feedback visual.",
+    highlights: ["Estados dinâmicos", "Fetch API", "Tratamento de dados"],
     tags: ["API REST", "JavaScript"],
     featured: false,
   },
@@ -182,6 +204,16 @@ function renderProjects() {
           <div class="project-card__body">
             <h3>${project.title}</h3>
             <p>${project.text}</p>
+            <div class="project-card__case">
+              <span>O que resolve</span>
+              <p>${project.result}</p>
+            </div>
+            <div class="project-card__features">
+              <span>Diferenciais</span>
+              <ul>
+                ${project.highlights.map((highlight) => `<li>${highlight}</li>`).join("")}
+              </ul>
+            </div>
             ${
               project.url
                 ? `<a class="project-card__link" href="${project.url}" target="_blank" rel="noreferrer">Acessar projeto</a>`
